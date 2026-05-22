@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BettingRaja</title>
+  <style>
+    body{
+      background:#0f0f0f;
+      color:white;
+      font-family:Arial;
+      text-align:center;
+      padding:50px;
+    }
+
+    .box{
+      background:#1c1c1c;
+      padding:30px;
+      border-radius:20px;
+      max-width:400px;
+      margin:auto;
+    }
+
+    button{
+      background:gold;
+      border:none;
+      padding:15px 25px;
+      border-radius:10px;
+      font-size:18px;
+      cursor:pointer;
+    }
+
+    h1{
+      color:gold;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>🎮 BettingRaja</h1>
+
+  <p>
+    India's Skill Gaming Platform
+  </p>
+
+  <h2 id="coins">Coins: 100</h2>
+
+  <button onclick="spin()">
+    Spin & Win
+  </button>
+
+</div>
+
+<script>
+
+let coins = 100;
+
+function spin(){
+
+  let reward = Math.floor(Math.random()*50);
+
+  coins += reward;
+
+  document.getElementById("coins").innerHTML =
+  "Coins: " + coins;
+
+  alert("You won " + reward + " coins!");
+
+}
+
+</script>
+
+</body>
+</html>
